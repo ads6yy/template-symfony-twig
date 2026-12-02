@@ -35,7 +35,7 @@
         "symfony/security-bundle": "8.0.*",
         "symfony/translation": "8.0.*",
         "symfony/twig-bundle": "8.0.*",
-        "symfony/validator": "8.0.*",
+        "symfony/validator": "8.1.*",
         "symfony/workflow": "8.0.*",
         "symfony/yaml": "8.0.*",
         "symfonycasts/reset-password-bundle": "^1.25",
